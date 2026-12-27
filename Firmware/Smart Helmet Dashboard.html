@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<!-- saved from url=(0052)file:///C:/Users/HP/Downloads/smarthelmet/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Helmet Dashboard</title>
+
+    <link rel="stylesheet" href="./Smart Helmet Dashboard_files/style.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <h2>SMART HELMET</h2>
+
+        <ul>
+            <li><a href="file:///C:/Users/HP/Downloads/smarthelmet/index.html#dashboard">Dashboard</a></li>
+            <li><a href="file:///C:/Users/HP/Downloads/smarthelmet/index.html#worker">Worker Details</a></li>
+            <li><a href="file:///C:/Users/HP/Downloads/smarthelmet/index.html#sensors">Sensor Monitoring</a></li>
+            <li><a href="file:///C:/Users/HP/Downloads/smarthelmet/index.html#location">Location</a></li>
+            <li><a href="file:///C:/Users/HP/Downloads/smarthelmet/index.html#alerts">Emergency Alerts</a></li>
+        </ul>
+
+    </div>
+
+
+    <!-- MAIN CONTENT -->
+    <div class="main">
+
+        <!-- NAVBAR -->
+        <div class="navbar">
+
+            <h2>Worker Monitoring Station</h2>
+
+            <p>System Status: <span>Online</span></p>
+
+        </div>
+
+
+        <!-- DASHBOARD -->
+        <section id="dashboard">
+
+            <h1>Dashboard Overview</h1>
+
+            <p>Monitor industrial worker safety.</p>
+
+        </section>
+
+
+        <!-- WORKER DETAILS -->
+        <section id="worker">
+
+            <h2>Worker Details</h2>
+
+            <div class="card">
+                <h3>Worker ID</h3>
+                <p>Worker 01</p>
+            </div>
+
+        </section>
+
+
+        <!-- SENSOR MONITORING -->
+        <section id="sensors">
+
+            <h2>Sensor Monitoring</h2>
+
+            <div class="container">
+
+                <div class="card">
+                    <h3>Helmet Status</h3>
+                    <p id="helmet" style="color: red;">Helmet Not Worn</p>
+                </div>
+
+                <div class="card">
+                    <h3>Gas Level</h3>
+                    <p><span id="gas">850</span> ppm</p>
+                </div>
+
+                <div class="card">
+                    <h3>Fall Detection</h3>
+                    <p id="fall" style="color: red;">Fall Detected</p>
+                </div>
+
+                <div class="card">
+                    <h3>LoRa Communication</h3>
+                    <p id="lora" style="color: red;">Disconnected</p>
+                </div>
+
+            </div>
+
+            <button onclick="updateDashboard()">
+                Update Dashboard
+            </button>
+
+        </section>
+
+
+        <!-- LOCATION -->
+        <section id="location">
+
+            <h2>Location Tracking</h2>
+
+            <div class="card">
+                <p id="locationStatus">
+                    Location data not received
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- EMERGENCY ALERTS -->
+        <section id="alerts">
+
+            <h2>Emergency Alerts</h2>
+
+            <div class="card">
+
+                <p id="alertMessage" style="color: red; font-weight: bold;">EMERGENCY! SOS ALERT ACTIVATED!</p>
+
+                <button onclick="emergencyAlert()">
+                    Test SOS Alert
+                </button>
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <script src="./Smart Helmet Dashboard_files/script.js"></script>
+
+
+
+</body></html>
